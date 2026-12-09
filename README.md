@@ -115,8 +115,8 @@ Fill in these values after running main.py:
 
 | Metric | NumPy Model | Scikit-learn |
 |---|---|---|
-| Test MSE | Add result | Add result |
-| Test R2 | Add result | Add result |
+| Test MSE |  0.5559990732458019 | 0.5558915986952442 |
+| Test R2 | 0.575705689995975| 0.575787706032451 |
 
 The coefficients and intercepts are also compared.
 
